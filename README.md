@@ -1,53 +1,42 @@
-# Portfolio_java
+# Ajinkya Bhondave — Portfolio 
 
-This is my personal portfolio website built using **Java Spring Boot**. It showcases my skills, projects, education, and contact information in a clean and responsive design.
+A full-stack personal portfolio site.
+Backend: Java Spring Boot (REST API + H2 database for the contact form). 
+Frontend: HTML, Tailwind CSS, vanilla JavaScript.
 
-## Features
+## Requirements
 
-* Home page with introduction
-* About Me section
-* Skills section
-* Projects showcase
-* Contact form
-* Responsive design for desktop and mobile
+- **Java 17+** (JDK) — check with `java -version`
+- **Maven** (or use the included `mvnw` wrapper if you add one — see note below)
+- **VS Code** with the **Extension Pack for Java** and **Spring Boot Extension Pack**
+  (search these in the VS Code Extensions tab)
 
-## Technologies Used
+## How to run in VS Code
 
-* Java
-* Spring Boot
-* HTML
-* CSS
-* JavaScript
+1. Unzip this project and open the `portfolio` folder in VS Code
+2. Let VS Code index the Maven project (it will prompt to install Java extensions if missing — accept)
+3. Open `src/main/java/com/portfolio/PortfolioApplication.java`
+4. Click the **Run** button above the `main` method (or press `F5`)
+5. Once it starts, open your browser to: **http://localhost:8080**
 
-## Getting Started
 
-1. Clone the repository:
+## Project structure
 
-   ```bash
-   git clone https://github.com/Ajinkyabhondave90/portfolio_java.git
-   ```
+portfolio/
+├── pom.xml
+├── src/main/java/com/portfolio/
+│   ├── PortfolioApplication.java     
+│   ├── controller/
+│   │   ├── ContactController.java     
+│   │   └── GlobalExceptionHandler.java 
+│   ├── model/ContactMessage.java       
+│   └── repository/ContactMessageRepository.java
+└── src/main/resources/
+    ├── application.properties          
+    └── static/
+        ├── index.html                  
+        ├── css/style.css               
+        └── js/script.js                 
 
-2. Open the project in your IDE.
-
-3. Run the `PortfolioApplication` class.
-
-4. Open your browser and visit:
-
-   ```
-   http://localhost:8080
-   ```
-
-## Project Structure
-
-```
-src/
- ├── main/
- │   ├── java/
- │   ├── resources/
- │   │   ├── static/
- │   │   └── templates/
-```
-
-## About
-
-This project was created to practice Spring Boot development and to build a professional portfolio that represents my work and skills.
+## Author
+Ajinkya Bhondve
